@@ -29,7 +29,9 @@ So for the word "Test" using the key = 1 So we will move each character to its d
 * get the character in the new index out of the equation from the helper map letterDic and add it to the result map at the same index instead of the current element character.
 
 ## The Code to handle the Encryption part:
-
+`private void enc_startActionPerformed(java.awt.event.ActionEvent evt) {
+//GEN-FIRST:event_enc_startActionPerformed
+        // TODO add your handling code here:`
 `private void enc_startActionPerformed(java.awt.event.ActionEvent evt) {
 //GEN-FIRST:event_enc_startActionPerformed
         // TODO add your handling code here:
