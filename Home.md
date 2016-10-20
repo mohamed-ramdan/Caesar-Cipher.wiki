@@ -1339,6 +1339,6 @@ So the index of the key that produced the max correlation coefficient is the des
             newFreqCorr_key1.add(encCharsFreq.get('a'));
         }        
         return newFreqCorr_key1;
-    }`
+    }
 
 Download or clone the complete Application Demo from [Demo](https://github.com/mohamed-ramdan/ceaser-cipher)
