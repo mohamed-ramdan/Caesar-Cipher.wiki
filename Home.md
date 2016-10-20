@@ -30,7 +30,9 @@ So for the word "Test" using the key = 1 So we will move each character to its d
 
 ## The Code to handle the Encryption part:
 
-` private void enc_startActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_enc_startActionPerformed
+` 
+private void enc_startActionPerformed(java.awt.event.ActionEvent evt) {
+//GEN-FIRST:event_enc_startActionPerformed
         // TODO add your handling code here:
         
         JFileChooser jfc = new JFileChooser(); 
