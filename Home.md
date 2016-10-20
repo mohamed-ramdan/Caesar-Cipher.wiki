@@ -1,6 +1,10 @@
 # Caesar-Cipher wiki!
 
 In this simple Java application I will show the Caesar cipher encryption and decryption.
+
+Download or clone the complete Application Demo from Demo
+
+
 ## 1- Encryption 
 The Simple Caesar method shifts the characters by a specific number called the cipher key.  
 The key is a number between 1 - 26 the number of English language letters. 
