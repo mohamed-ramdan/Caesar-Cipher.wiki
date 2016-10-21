@@ -195,6 +195,7 @@ So for the word "Test" using the key = 1 So we will move each character to its d
 To decipher a given text that had been ciphered using Caesar methodology all you need is just guess the key value that would be a number between 1-26. 
 We can guess the key using the coefficient correlation equation between the frequency of the text and the English language letters global frequency.
 
+
 ### Equation:
 =============
 
@@ -209,6 +210,40 @@ while:
 ## The max value of R represents the key.
 
 So the index of the key that produced the max correlation coefficient is the desired key.
+
+We need to loop times of English language letters which is = 26 foreach loop the key will be assumed as a number of shift.
+
+therefore, we can find something like that 
+
+while default[] is the array that hold the global frequency of English letters and msg[] hold the frequency of the encrypted message.
+
+in the 1st loop
+
+default[1] * msg[1]  --> freq letter 'a' * freq letter 'a'
+
+default[2] * msg[2]  --> freq letter 'b' * freq letter 'b'
+
+and so on...
+
+
+in the 2nd loop
+
+default[1] * msg[1]  --> freq letter 'a' * freq letter 'z'
+
+default[2] * msg[2]  --> freq letter 'b' * freq letter 'a'
+
+and so on...
+
+in the 3rd loop
+
+default[1] * msg[1]  --> freq letter 'a' * freq letter 'y'
+
+default[2] * msg[2]  --> freq letter 'b' * freq letter 'z'
+
+default[3] * msg[2]  --> freq letter 'c' * freq letter 'a'
+
+and so on...
+
 
 ## To Encrypt using a Caesar equation:
 * Create a static map contains a key as the English letters and the value is the global frequency for each letter
