@@ -22,7 +22,7 @@ if the key was = 2the letters become
 So for the word "Test" using the key = 1 So we will move each character to its direct next character result the word "uftu".
 
 
-## Caesar Equation 
+### Caesar Equation 
 newLetterIndex = (oldLetterIndex + Key) mod(26)
 
 ## To Encrypt using a Caesar equation:
