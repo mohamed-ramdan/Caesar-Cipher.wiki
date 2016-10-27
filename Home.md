@@ -1,4 +1,4 @@
-# Caesar-Cipher Simple Tutorial in java!
+# Caesar-Cipher Simple Tutorial In Java!
 
 In this simple Java application I will show the Caesar cipher encryption and decryption.
 
