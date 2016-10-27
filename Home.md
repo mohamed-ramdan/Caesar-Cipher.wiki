@@ -2,7 +2,7 @@
 
 In this simple Java application I will show the Caesar cipher encryption and decryption.
 
-Download the complete Application Demo from [Demo](https://github.com/mohamed-ramdan/ceaser-cipher)
+Download the complete Application [Demo](https://github.com/mohamed-ramdan/ceaser-cipher)
 
 
 ## 1- Encryption 
@@ -1384,4 +1384,4 @@ and so on...
         return newFreqCorr_key1;
     }
 
-Download or clone the complete Application Demo from [Demo](https://github.com/mohamed-ramdan/ceaser-cipher)
+Download the complete Application [Demo](https://github.com/mohamed-ramdan/ceaser-cipher)
