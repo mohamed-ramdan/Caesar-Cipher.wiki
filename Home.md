@@ -249,7 +249,7 @@ default[3] * msg[2]  --> freq letter 'c' * freq letter 'a'
 and so on...
 
 
-## To Decrypt using a Caesar equation:
+## To Decrypt using coefficient correlation equation:
 * Create a static map contains a key as the English letters and the value is the global frequency for each letter
 * Get the file content into an array of characters
 * Create a map for your letters and set the values by zero
