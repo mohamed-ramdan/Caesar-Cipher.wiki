@@ -262,7 +262,7 @@ and so on...
 * The index of the max value in this array is the key used in encryption using it we can reverse the Caesar equation and get the original text
 
 
-## The Code to handle the Encryption part:
+## The Code to handle the Decryption part:
 
 `private void dec_startActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_dec_startActionPerformed
         // TODO add your handling code here:
