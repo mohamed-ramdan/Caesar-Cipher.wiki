@@ -508,6 +508,12 @@ and so on...
                         // cisar cipher euqtion 
                         int charElementIndex = letterDic.get(result[i]);
                         int charElementIndexWithKey = charElementIndex - theKey;
+
+                        // the check to solve the bug
+                        if (charElementIndexWithKey < 0)
+                        {
+	                    charElementIndexWithKey = (26 + charElementIndex) - theKey;
+                        }
                         int encIndex = charElementIndexWithKey % 26; 
                         finalResult.add(indexDic.get(encIndex));
                         
